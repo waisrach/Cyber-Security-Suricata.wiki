@@ -1,4 +1,4 @@
-# Install Suricata dan Konfigurasi Pada Debian Server
+# Test Suricata Dengan Menyerang Server Menggunakan Metode Brute Force Dengan Tools Hydra di Kali Linux
 -> Install Suricata
 
 Pertama, perbarui repositori dengan perintah berikut:
